@@ -1,7 +1,7 @@
 <!-- I want to review in Japanese. -->
 
 <!-- public のリポジトリでは、どの欄にも人や取引先の名前と、社内の資料の中身を書かない（URL に入るページのタイトルも含む） -->
-<!-- public のリポジトリで脆弱性を直すときは、Security Advisory の一時的な private fork で直す。PR のタイトル・ブランチ名・コミットにも中身を書かない -->
+<!-- public のリポジトリの脆弱性は、Security Advisory の一時的な private fork で直す。Issue・PR のタイトル・ブランチ名・コミットにも、脆弱性の中身を書かない -->
 
 ## 🔗 関連 URL
 
